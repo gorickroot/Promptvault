@@ -1,0 +1,13 @@
+{
+  "name": "PromptVault — AI Prompt Library",
+  "short_name": "PromptVault",
+  "description": "Save and organise your favourite AI prompts",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#c17941",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
